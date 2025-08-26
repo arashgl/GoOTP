@@ -86,7 +86,7 @@ A production-ready OTP authentication service built with Go, featuring clean arc
 
    ```bash
    git clone <repository-url>
-   cd otp-auth-service
+   cd GoOTP
    ```
 
 2. **Start services**
