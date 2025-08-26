@@ -145,7 +145,7 @@ POST /v1/auth/otp/request
 Content-Type: application/json
 
 {
-  "phone": "+1234567890"
+  "phone": "0917..."
 }
 ```
 
